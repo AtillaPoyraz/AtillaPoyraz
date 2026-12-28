@@ -34,7 +34,7 @@ I enjoy transforming ideas into real-world products while continuously improving
 |---|---|---|
 | **[Lexirill](https://github.com/AtillaPoyraz/Lexirill)** | Open-source, offline-first vocabulary app · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) | iOS released · Android closed beta |
 | <a href="https://github.com/AtillaPoyraz/CadetReady-Showcase"><img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logo" width="44" /></a> **[CadetReady](https://github.com/AtillaPoyraz/CadetReady-Showcase)** | AI-assisted speaking, interview and cognitive skill practice · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) | iOS released |
-| **Monease** | Personal finance and expense management application | Development |
+| <a href="https://github.com/AtillaPoyraz/Monease-Showcase"><img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logo" width="44" /></a> **[Monease](https://github.com/AtillaPoyraz/Monease-Showcase)** | Local-first personal finance tracker, budgeting and cash-flow planning | Release preparation |
 | **30 Seconds Ahead** | First-person psychological horror and puzzle game | Development |
 | **Aircraft Engine RUL** | Machine learning research on aircraft engine remaining useful life | Academic Research |
 | **AltcoinHunter** | Algorithmic trading research and market analysis system | Development |
