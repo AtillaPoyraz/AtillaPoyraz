@@ -32,7 +32,7 @@ I enjoy transforming ideas into real-world products while continuously improving
 
 | Project | Description | Status |
 |---|---|---|
-| **Lexirill** | Vocabulary learning application for iOS and Android | Released |
+| **[Lexirill](https://github.com/AtillaPoyraz/Lexirill)** | Open-source, offline-first vocabulary app · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) | iOS released · Android closed beta |
 | **CadetReady** | Cognitive training and pilot assessment preparation platform | Released |
 | **Monease** | Personal finance and expense management application | Development |
 | **30 Seconds Ahead** | First-person psychological horror and puzzle game | Development |
