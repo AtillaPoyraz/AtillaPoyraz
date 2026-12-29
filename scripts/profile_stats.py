@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate bilingual, self-hosted SVG cards from public GitHub data only."""
+"""Generate bilingual, self-hosted SVG cards from public data and optionally selected private language totals."""
 import argparse
 from collections import Counter
 from html import escape
@@ -19,10 +19,10 @@ API = "https://api.github.com"
 COLORS = {"HTML":"#e34c26","JavaScript":"#f1e05a","TypeScript":"#3178c6","Python":"#3572a5","Swift":"#f05138","Kotlin":"#a97bff","C":"#a9b6c5","C++":"#f34b7d","C#":"#8bcb50","CSS":"#a277d9","Astro":"#ff9266","Shell":"#89e051","Java":"#b07219","Other":"#64748b"}
 PALETTE = ("#58a6ff", "#2dd4bf", "#e2b86a", "#a78bfa", "#f472b6", "#94a3b8")
 
-def api(path, params=None):
+def api(path, params=None, *, private_token=None):
     url = API + path + ("?" + urlencode(params) if params else "")
     headers = {"Accept":"application/vnd.github+json", "User-Agent":"AtillaPoyraz-profile-stats", "X-GitHub-Api-Version":"2022-11-28"}
-    token = os.environ.get("GH_TOKEN")
+    token = private_token if private_token is not None else os.environ.get("GH_TOKEN")
     if token:
         headers["Authorization"] = "Bearer " + token
     for attempt in range(3):
@@ -30,7 +30,7 @@ def api(path, params=None):
             with urlopen(Request(url, headers=headers), timeout=30) as res:
                 return json.load(res)
         except HTTPError as exc:
-            if exc.code in (401, 403, 404) and "Authorization" in headers:
+            if private_token is None and exc.code in (401, 403, 404) and "Authorization" in headers:
                 # Public endpoints remain accessible without an installation token.
                 headers.pop("Authorization")
                 continue
@@ -47,6 +47,34 @@ def count_search(endpoint, qualifier):
     if result.get("incomplete_results") is not False:
         raise RuntimeError("Incomplete GitHub search results; retaining existing cards")
     return int(result["total_count"])
+
+def collect_private_languages(token):
+    """Read only language byte totals, never source code or private repo details into output."""
+    totals = Counter()
+    found = 0
+    try:
+        for page in range(1, 101):
+            batch = api("/user/repos", {"visibility":"private","affiliation":"owner","per_page":100,"page":page}, private_token=token)
+            if not isinstance(batch, list):
+                raise ValueError("Unexpected private repository response")
+            for repo in batch:
+                if repo.get("private") is not True or repo.get("fork") or repo["owner"]["login"].lower() != USER.lower():
+                    continue
+                found += 1
+                data = api("/repos/" + quote(repo["full_name"], safe="/") + "/languages", private_token=token)
+                if not isinstance(data, dict) or not all(isinstance(v,int) and v >= 0 for v in data.values()):
+                    raise ValueError("Unexpected private language response")
+                totals.update(data)
+            if len(batch) < 100:
+                break
+        else:
+            raise RuntimeError("Private repository pagination limit exceeded")
+        if not found:
+            raise RuntimeError("No eligible private repositories were authorized")
+    except Exception:
+        # Do not expose private repository names, URLs or credentials in public Actions logs.
+        raise RuntimeError("Private language refresh failed; verify the token's selected repositories and Metadata read permission. Existing cards retained.") from None
+    return totals
 
 def collect():
     repos = []
@@ -65,12 +93,15 @@ def collect():
         if not isinstance(data, dict) or not all(isinstance(v,int) and v >= 0 for v in data.values()):
             raise ValueError("Unexpected language response")
         sizes.update(data)
+    private_token = os.environ.get("PROFILE_LANGUAGES_TOKEN", "").strip()
+    if private_token:
+        sizes.update(collect_private_languages(private_token))
     return {"repos":len(repos),"stars":sum(r["stargazers_count"] for r in repos),
             "forks":sum(r["forks_count"] for r in repos),
             "commits":count_search("commits", ""),
             "prs":count_search("issues", "is:pr"),
             "issues":count_search("issues", "is:issue"),
-            "languages":dict(sizes),"basis":"bytes"}
+            "languages":dict(sizes),"basis":"bytes","language_scope":"mixed" if private_token else "public"}
 
 def txt(x,y,value,size=13,color="#c9d7e5",weight=400,anchor="start"):
     return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{escape(str(value))}</text>'
@@ -130,7 +161,10 @@ def language_card(d,tr):
         body += rect(x,y-10,10,10,color,3)
         body += txt(x+17,y,label if len(label)<=20 else label[:19]+"…",12)
         body += txt(x+199,y,f"{value/total:.1%}",12,"#e6edf3",600,"end")
-    foot = ("Açık depolardaki kod baytlarına göre" if tr else "By code bytes across public repositories") if d.get("basis")=="bytes" else ("İlk görüntü · depo başına ana dil" if tr else "Initial snapshot · primary language per repository")
+    if d.get("language_scope") == "mixed":
+        foot = "Kod baytları · açık + seçili özel depolar" if tr else "Code bytes · public + selected private repositories"
+    else:
+        foot = ("Açık depolardaki kod baytlarına göre" if tr else "By code bytes across public repositories") if d.get("basis")=="bytes" else ("İlk görüntü · depo başına ana dil" if tr else "Initial snapshot · primary language per repository")
     body += txt(20,224,foot,11,"#8b9eb1")
     return svg(title, "; ".join(f"{n}: {v/total:.1%}" for n,v in items),body)
 

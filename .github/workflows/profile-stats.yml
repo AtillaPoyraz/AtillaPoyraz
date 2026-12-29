@@ -24,9 +24,10 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - name: Generate public statistics
+      - name: Generate profile statistics
         env:
           GH_TOKEN: ${{ github.token }}
+          PROFILE_LANGUAGES_TOKEN: ${{ secrets.PROFILE_LANGUAGES_TOKEN }}
         run: python3 scripts/profile_stats.py
       - name: Commit updated cards if changed
         run: |
@@ -37,6 +38,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh public profile statistics"
+          git commit -m "chore: refresh profile statistics"
           git pull --rebase origin main
           git push origin HEAD:main
