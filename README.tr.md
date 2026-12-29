@@ -34,7 +34,7 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 - **Bilgisayar Mühendisliği Lisans** — Kütahya Dumlupınar Üniversitesi, 2017–2024.
 - Yüksek lisans araştırması: NASA C-MAPSS verisiyle sensör kaybı altında Kalan Faydalı Ömür (Remaining Useful Life, RUL) tahmini.
 
-[Yazılım özgeçmişi](https://atillapoyraz.github.io/portfolio/resume/tr/) · [Akademik araştırma](https://atillapoyraz.github.io/portfolio/tr/#research) · [Sistem mimarileri](https://atillapoyraz.github.io/portfolio/tr/#architecture)
+[Yazılım özgeçmişi](https://atillapoyraz.github.io/portfolio/resume/tr/) · [Akademik araştırma](https://atillapoyraz.github.io/portfolio/tr/#research) · [Sistem mimarileri](https://atillapoyraz.github.io/portfolio/tr/#architecture) · [Vaka çalışmaları](https://atillapoyraz.github.io/portfolio/case-studies/tr/)
 
 ## Öne çıkan projeler
 
