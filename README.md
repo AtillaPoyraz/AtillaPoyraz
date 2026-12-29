@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="assets/profile-banner.svg" alt="Atilla Poyraz — Computer Engineer and Software Developer" width="100%" />
+
 # Hi, I'm Atilla Poyraz 👋
 
 ### Computer Engineer | Software Developer | MSc Student
@@ -8,6 +10,7 @@
 Mobile Development • Artificial Intelligence • Game Development • Aviation Technology
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atilla-poyraz-864406145/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AtillaPoyraz)
 
 </div>
@@ -32,12 +35,12 @@ I enjoy transforming ideas into real-world products while continuously improving
 
 | Project | Description | Status |
 |---|---|---|
-| **[Lexirill](https://github.com/AtillaPoyraz/Lexirill)** | Open-source, offline-first vocabulary app · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) | iOS released · Android closed beta |
+| <a href="https://github.com/AtillaPoyraz/Lexirill"><img src="https://raw.githubusercontent.com/AtillaPoyraz/Lexirill/main/docs/brand/icon.svg" alt="Lexirill logo" width="44" /></a> **[Lexirill](https://github.com/AtillaPoyraz/Lexirill)** | Open-source, offline-first vocabulary app · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) | iOS released · Android closed beta |
 | <a href="https://github.com/AtillaPoyraz/CadetReady-Showcase"><img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logo" width="44" /></a> **[CadetReady](https://github.com/AtillaPoyraz/CadetReady-Showcase)** | AI-assisted speaking, interview and cognitive skill practice · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) | iOS released |
 | <a href="https://github.com/AtillaPoyraz/Monease-Showcase"><img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logo" width="44" /></a> **[Monease](https://github.com/AtillaPoyraz/Monease-Showcase)** | Local-first personal finance tracker, budgeting and cash-flow planning | Release preparation |
-| **30 Seconds Ahead** | First-person psychological horror and puzzle game | Development |
-| **Aircraft Engine RUL** | Machine learning research on aircraft engine remaining useful life | Academic Research |
-| **AltcoinHunter** | Algorithmic trading research and market analysis system | Development |
+| **[30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase)** | First-person psychological horror and puzzle game | Development |
+| **[Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research)** | Machine learning research on aircraft engine remaining useful life | Academic Research |
+| **[AltcoinHunter](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase)** | Algorithmic trading research and market analysis system | Development |
 | **Unknown** | Interactive, story-driven mobile game | Development |
 
 ## 🛠️ Technical Skills
