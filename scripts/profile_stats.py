@@ -48,6 +48,14 @@ def count_search(endpoint, qualifier):
         raise RuntimeError("Incomplete GitHub search results; retaining existing cards")
     return int(result["total_count"])
 
+def equal_repo_shares(data):
+    """Give each nonempty repository a total weight of exactly one."""
+    if not isinstance(data, dict) or not all(isinstance(v, int) and v >= 0 for v in data.values()):
+        raise ValueError("Unexpected repository language response")
+    total = sum(data.values())
+    return {name: value / total for name, value in data.items() if value > 0} if total else {}
+
+
 def collect_private_languages(token):
     """Read only language byte totals, never source code or private repo details into output."""
     totals = Counter()
@@ -62,9 +70,7 @@ def collect_private_languages(token):
                     continue
                 found += 1
                 data = api("/repos/" + quote(repo["full_name"], safe="/") + "/languages", private_token=token)
-                if not isinstance(data, dict) or not all(isinstance(v,int) and v >= 0 for v in data.values()):
-                    raise ValueError("Unexpected private language response")
-                totals.update(data)
+                totals.update(equal_repo_shares(data))
             if len(batch) < 100:
                 break
         else:
@@ -90,9 +96,7 @@ def collect():
     sizes = Counter()
     for repo in repos:
         data = api("/repos/" + quote(repo["full_name"], safe="/") + "/languages")
-        if not isinstance(data, dict) or not all(isinstance(v,int) and v >= 0 for v in data.values()):
-            raise ValueError("Unexpected language response")
-        sizes.update(data)
+        sizes.update(equal_repo_shares(data))
     private_token = os.environ.get("PROFILE_LANGUAGES_TOKEN", "").strip()
     if private_token:
         sizes.update(collect_private_languages(private_token))
@@ -101,7 +105,7 @@ def collect():
             "commits":count_search("commits", ""),
             "prs":count_search("issues", "is:pr"),
             "issues":count_search("issues", "is:issue"),
-            "languages":dict(sizes),"basis":"bytes","language_scope":"mixed" if private_token else "public"}
+            "languages":dict(sizes),"basis":"equal_repos","language_scope":"mixed" if private_token else "public"}
 
 def txt(x,y,value,size=13,color="#c9d7e5",weight=400,anchor="start"):
     return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{escape(str(value))}</text>'
@@ -140,15 +144,15 @@ def stats_card(d,tr):
     return svg(title, "; ".join(summary),body)
 
 def language_card(d,tr):
-    title = "En çok kullanılan diller" if tr else "Most used languages"
+    title = "Programlama dili dağılımı" if tr else "Programming language distribution"
     sizes = Counter({k:v for k,v in d["languages"].items() if v>0})
     total = sum(sizes.values())
     if not total:
         message = "Henüz dil verisi yok" if tr else "No language data yet"
         return svg(title,message,txt(20,120,message,15))
-    items = sizes.most_common()
-    if len(items)>6:
-        items = items[:5] + [("Other",sum(v for _,v in items[5:]))]
+    items = sorted(sizes.items(), key=lambda item: (-item[1], item[0].casefold()))
+    if len(items)>8:
+        items = items[:7] + [("Other",sum(v for _,v in items[7:]))]
     body = ""
     pos = 20
     for i,(name,value) in enumerate(items):
@@ -156,16 +160,18 @@ def language_card(d,tr):
         color = COLORS.get(name,PALETTE[i%len(PALETTE)])
         body += rect(round(pos,2),65,round(width,2),12,color)
         pos += width
-        x,y = 20+(i%2)*216,103+(i//2)*33
+        x,y = 20+(i%2)*216,99+(i//2)*29
         label = "Diğer" if tr and name=="Other" else name
         body += rect(x,y-10,10,10,color,3)
         body += txt(x+17,y,label if len(label)<=20 else label[:19]+"…",12)
         body += txt(x+199,y,f"{value/total:.1%}",12,"#e6edf3",600,"end")
-    if d.get("language_scope") == "mixed":
-        foot = "Kod baytları · açık + seçili özel depolar" if tr else "Code bytes · public + selected private repositories"
+    if d.get("basis") == "equal_repos":
+        foot = "Her kod içeren depo eşit ağırlıklı" if tr else "Equal weight per repository with code"
+        scope = ("Açık + seçili özel depolar · fork hariç" if tr else "Public + selected private repositories · no forks") if d.get("language_scope") == "mixed" else ("Açık depolar · fork hariç" if tr else "Public repositories · no forks")
     else:
-        foot = ("Açık depolardaki kod baytlarına göre" if tr else "By code bytes across public repositories") if d.get("basis")=="bytes" else ("İlk görüntü · depo başına ana dil" if tr else "Initial snapshot · primary language per repository")
-    body += txt(20,224,foot,11,"#8b9eb1")
+        foot = "Kod baytlarına göre" if tr else "By code bytes"
+        scope = "Açık + seçili özel depolar" if tr else "Public + selected private repositories"
+    body += txt(20,211,foot,11,"#8b9eb1") + txt(20,228,scope,10,"#8b9eb1")
     return svg(title, "; ".join(f"{n}: {v/total:.1%}" for n,v in items),body)
 
 def render(data):
@@ -174,7 +180,7 @@ def render(data):
     for tr in (False,True):
         suffix = "-tr" if tr else ""
         results[f"overview{suffix}.svg"] = stats_card(data,tr)
-        results[f"languages{suffix}.svg"] = language_card(data,tr)
+        results[f"language-distribution{suffix}.svg"] = language_card(data,tr)
     # Validate all four documents before touching existing files.
     for content in results.values():
         ElementTree.fromstring(content)
