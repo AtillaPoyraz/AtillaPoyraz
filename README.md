@@ -22,7 +22,7 @@ Mobile & Web Development • Artificial Intelligence • Game Development • Av
 
 ## About me
 
-Computer engineer, independent software developer and MSc student in Türkiye. I develop mobile products, study machine learning for aircraft-engine predictive maintenance, and build reliable Linux-based data systems. I also explore interactive experiences through independent game development.
+Computer engineer, independent software developer and MSc student in Türkiye. I develop mobile products and corporate websites, study machine learning for aircraft-engine predictive maintenance, and build reliable Linux-based data systems. I also explore interactive experiences through independent game development.
 
 Currently working as an Electrical Field Engineer on a large-scale construction project, while independently developing software products and pursuing graduate research in machine learning and aviation technology.
 
@@ -32,6 +32,8 @@ My work brings practical product development together with research, testing and
 
 - **MSc in Computer Engineering** — Kütahya Dumlupınar University, 2025–present (thesis track).
 - **BSc in Computer Engineering** — Kütahya Dumlupınar University, 2017–2024.
+- **Undergraduate capstone (2023)** — First-person horror game prototype in Unity 2021.3 and C#; player controls, NavMesh-based pursuit, and animation/audio triggers.
+- **English:** iTEP Academic Plus B2 (CEFR).
 - Graduate research: Remaining Useful Life (RUL) estimation under sensor loss using NASA C-MAPSS.
 
 [View software resume](https://atillapoyraz.github.io/portfolio/resume/) · [Academic research](https://atillapoyraz.github.io/portfolio/#research) · [Architecture diagrams](https://atillapoyraz.github.io/portfolio/#architecture) · [Case studies](https://atillapoyraz.github.io/portfolio/case-studies/)
@@ -100,6 +102,8 @@ Follow the engineering work behind the projects: [Aircraft Engine RUL](https://g
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=for-the-badge&logo=revenuecat&logoColor=white)
 
 ### Artificial Intelligence & Data Science
