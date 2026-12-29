@@ -136,11 +136,16 @@ Projelerin mühendislik çalışmalarını takip et: [Aircraft Engine RUL](https
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AtillaPoyraz&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+<img width="48%" src="assets/stats/overview-tr.svg" alt="Herkese açık GitHub istatistikleri" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtillaPoyraz&layout=compact&theme=github_dark&hide_border=true" />
+<img width="48%" src="assets/stats/languages-tr.svg" alt="En çok kullanılan programlama dilleri" />
 
-<img src="https://streak-stats.demolab.com?user=AtillaPoyraz&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AtillaPoyraz&theme=github-dark-blue&hide_border=true" alt="GitHub katkı serisi" />
 
 </div>
 
