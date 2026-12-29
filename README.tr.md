@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Atilla Poyraz — Bilgisayar Mühendisi ve Yazılım Geliştirici" width="100%" />
+<img src="assets/profile-banner-tr.svg" alt="Atilla Poyraz — Bilgisayar Mühendisi ve Yazılım Geliştirici" width="100%" />
 
 # Merhaba, ben Atilla Poyraz 👋
 
