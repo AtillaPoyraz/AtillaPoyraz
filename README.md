@@ -50,7 +50,7 @@ My work brings practical product development together with research, testing and
 
 | Project | Description | Explore |
 | :--- | :--- | :--- |
-| <img src="https://artisanhalicilik.com/favicon.ico?v=2" alt="Artısan" width="48" /> **Artısan Halıcılık** | Corporate website for a professional flooring company with project references, service information and a quote inquiry interface. Built with Astro and Tailwind CSS. | [Visit website](https://artisanhalicilik.com/) · [Case study](https://atillapoyraz.github.io/portfolio/case-studies/#artisan) |
+| **Artısan Halıcılık** | Corporate website for a professional flooring company with project references, service information and a quote inquiry interface. Built with Astro and Tailwind CSS. | [Visit website](https://artisanhalicilik.com/) · [Case study](https://atillapoyraz.github.io/portfolio/case-studies/#artisan) |
 
 ### Research, infrastructure & games
 
