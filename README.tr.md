@@ -50,7 +50,7 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 
 | Proje | Açıklama | Bağlantı |
 | :--- | :--- | :--- |
-| <img src="https://artisanhalicilik.com/favicon.ico?v=2" alt="Artısan" width="48" /> **Artısan Halıcılık** | Profesyonel zemin çözümleri firması için proje referansları, hizmet tanıtımı ve teklif talep arayüzü. Astro ve Tailwind CSS ile geliştirildi. | [Siteyi ziyaret et](https://artisanhalicilik.com/) · [Vaka çalışması](https://atillapoyraz.github.io/portfolio/case-studies/tr/#artisan) |
+| **Artısan Halıcılık** | Profesyonel zemin çözümleri firması için proje referansları, hizmet tanıtımı ve teklif talep arayüzü. Astro ve Tailwind CSS ile geliştirildi. | [Siteyi ziyaret et](https://artisanhalicilik.com/) · [Vaka çalışması](https://atillapoyraz.github.io/portfolio/case-studies/tr/#artisan) |
 
 ### Araştırma, altyapı ve oyunlar
 
