@@ -7,7 +7,7 @@
 
 ### Computer Engineer | Software Developer | MSc Student
 
-Mobile Development • Artificial Intelligence • Game Development • Aviation Technology
+Mobile & Web Development • Artificial Intelligence • Game Development • Aviation Technology
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atilla-poyraz-864406145/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/)
@@ -45,6 +45,12 @@ My work brings practical product development together with research, testing and
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Lexirill/main/docs/brand/icon.svg" alt="Lexirill logo" width="48" /> **Lexirill** | Free, ad-free, open-source vocabulary learning with native widgets, offline study and review. iOS released; Android closed testing. | [Repository](https://github.com/AtillaPoyraz/Lexirill) · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logo" width="48" /> **CadetReady** | AI-assisted speaking and interview practice, cognitive exercises and preparation planning for cadet pilot candidates. iOS released. | [Showcase](https://github.com/AtillaPoyraz/CadetReady-Showcase) · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logo" width="48" /> **Monease** | Local-first personal finance tracking, recurring bills, budgets and cash-flow estimates. Release preparation. | [Showcase](https://github.com/AtillaPoyraz/Monease-Showcase) |
+
+### Corporate web development
+
+| Project | Description | Explore |
+| :--- | :--- | :--- |
+| <img src="https://artisanhalicilik.com/favicon.ico?v=2" alt="Artısan" width="48" /> **Artısan Halıcılık** | Corporate website for a professional flooring company with project references, service information and a quote inquiry interface. Built with Astro and Tailwind CSS. | [Visit website](https://artisanhalicilik.com/) · [Case study](https://atillapoyraz.github.io/portfolio/case-studies/#artisan) |
 
 ### Research, infrastructure & games
 
