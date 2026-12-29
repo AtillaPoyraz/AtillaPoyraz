@@ -7,7 +7,7 @@
 
 ### Bilgisayar Mühendisi | Yazılım Geliştirici | Yüksek Lisans Öğrencisi
 
-Mobil Geliştirme • Yapay Zekâ • Oyun Geliştirme • Havacılık Teknolojileri
+Mobil ve Web Geliştirme • Yapay Zekâ • Oyun Geliştirme • Havacılık Teknolojileri
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atilla-poyraz-864406145/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/tr/)
@@ -45,6 +45,12 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Lexirill/main/docs/brand/icon.svg" alt="Lexirill logosu" width="48" /> **Lexirill** | Ücretsiz, reklamsız ve açık kaynak kelime öğrenme uygulaması; yerel widget'lar, çevrimdışı çalışma ve tekrar. iOS yayında, Android kapalı testte. | [Türkçe README](https://github.com/AtillaPoyraz/Lexirill/blob/main/README.tr.md) · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logosu" width="48" /> **CadetReady** | Cadet pilot adayları için yapay zekâ destekli konuşma, mülakat ve bilişsel egzersiz pratiği ile hazırlık planlama. iOS yayında. | [Türkçe tanıtım](https://github.com/AtillaPoyraz/CadetReady-Showcase/blob/main/README.tr.md) · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logosu" width="48" /> **Monease** | Yerel öncelikli kişisel finans takibi, düzenli faturalar, bütçeler ve nakit akışı tahminleri. Yayın hazırlığında. | [Türkçe tanıtım](https://github.com/AtillaPoyraz/Monease-Showcase/blob/main/README.tr.md) |
+
+### Kurumsal web geliştirme
+
+| Proje | Açıklama | Bağlantı |
+| :--- | :--- | :--- |
+| <img src="https://artisanhalicilik.com/favicon.ico?v=2" alt="Artısan" width="48" /> **Artısan Halıcılık** | Profesyonel zemin çözümleri firması için proje referansları, hizmet tanıtımı ve teklif talep arayüzü. Astro ve Tailwind CSS ile geliştirildi. | [Siteyi ziyaret et](https://artisanhalicilik.com/) · [Vaka çalışması](https://atillapoyraz.github.io/portfolio/case-studies/tr/#artisan) |
 
 ### Araştırma, altyapı ve oyunlar
 
