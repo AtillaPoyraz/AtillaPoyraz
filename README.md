@@ -11,37 +11,50 @@ Mobile Development • Artificial Intelligence • Game Development • Aviation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atilla-poyraz-864406145/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AtillaPoyraz)
+
+**English** · [Türkçe](README.tr.md)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
-I'm a Computer Engineer, independent software developer and master's student with a passion for building practical, reliable and innovative software solutions.
+Computer engineer, independent software developer and MSc student in Türkiye. I develop mobile products, study machine learning for aircraft-engine predictive maintenance, and build reliable Linux-based data systems. I also explore interactive experiences through independent game development.
 
-- 🎓 BSc in Computer Engineering
-- 📚 Currently pursuing an MSc in Computer Engineering
-- 📱 Developing mobile applications for iOS and Android
-- 🧠 Researching machine learning and predictive maintenance
-- ✈️ Exploring aviation technology and intelligent systems
-- 🎮 Developing independent games with Unreal Engine 5
-- 🌍 Based in Türkiye
+My work brings practical product development together with research, testing and engineering discipline.
 
-I enjoy transforming ideas into real-world products while continuously improving my engineering and software development skills.
+## Featured projects
 
-## 🚀 Featured Projects
+### Mobile products
 
-| Project | Description | Status |
-|---|---|---|
-| <a href="https://github.com/AtillaPoyraz/Lexirill"><img src="https://raw.githubusercontent.com/AtillaPoyraz/Lexirill/main/docs/brand/icon.svg" alt="Lexirill logo" width="44" /></a> **[Lexirill](https://github.com/AtillaPoyraz/Lexirill)** | Open-source, offline-first vocabulary app · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) | iOS released · Android closed beta |
-| <a href="https://github.com/AtillaPoyraz/CadetReady-Showcase"><img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logo" width="44" /></a> **[CadetReady](https://github.com/AtillaPoyraz/CadetReady-Showcase)** | AI-assisted speaking, interview and cognitive skill practice · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) | iOS released |
-| <a href="https://github.com/AtillaPoyraz/Monease-Showcase"><img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logo" width="44" /></a> **[Monease](https://github.com/AtillaPoyraz/Monease-Showcase)** | Local-first personal finance tracker, budgeting and cash-flow planning | Release preparation |
-| **[30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase)** | First-person psychological horror and puzzle game | Development |
-| **[Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research)** | Machine learning research on aircraft engine remaining useful life | Academic Research |
-| **[AltcoinHunter](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase)** | Algorithmic trading research and market analysis system | Development |
-| **Unknown** | Interactive, story-driven mobile game | Development |
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/AtillaPoyraz/Lexirill/main/docs/brand/icon.svg" alt="Lexirill logo" width="48" /> **Lexirill** | Free, ad-free, open-source vocabulary learning with native widgets, offline study and review. iOS released; Android closed testing. | [Repository](https://github.com/AtillaPoyraz/Lexirill) · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) |
+| <img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logo" width="48" /> **CadetReady** | AI-assisted speaking and interview practice, cognitive exercises and preparation planning for cadet pilot candidates. iOS released. | [Showcase](https://github.com/AtillaPoyraz/CadetReady-Showcase) · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) |
+| <img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logo" width="48" /> **Monease** | Local-first personal finance tracking, recurring bills, budgets and cash-flow estimates. Release preparation. | [Showcase](https://github.com/AtillaPoyraz/Monease-Showcase) |
+
+### Research, infrastructure & games
+
+| Project | Engineering focus | Documentation |
+| :--- | :--- | :--- |
+| **Aircraft Engine RUL** | Robust Remaining Useful Life estimation with NASA C-MAPSS, time-series regression, LSTM and sensor-loss experiments. Master's research. | [Research methodology](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research) |
+| **AltcoinHunter V7** | Hybrid Raspberry Pi 4 and Ubuntu research infrastructure, durable market-data pipelines, data qualification, replay and paper simulation. Research only. | [System architecture](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase) |
+| **30 Seconds Ahead** | Original first-person psychological horror and puzzle game in Unreal Engine 5. Gameplay interaction, state management and prototyping. In development. | [Game showcase](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase) |
+| **Unknown** | Interactive, story-driven mobile game. In development. | — |
+
+## Engineering approach
+
+- **Build and ship:** develop independently maintained mobile products with platform-specific integrations and real user workflows.
+- **Research rigor:** separate training, validation and testing; compare baselines; investigate errors instead of relying on a single metric.
+- **Reliable systems:** prioritize durable data collection, traceability, automated verification and explicit handling of failure.
+- **Iterative development:** prototype gameplay and product features, test the behavior, then refine the implementation.
+
+## Open source
+
+[Lexirill](https://github.com/AtillaPoyraz/Lexirill) is my open-source vocabulary-learning project. Its application code is MIT-licensed. Feedback, bug reports and contributions are welcome. The other showcases provide public technical documentation without exposing private implementations.
+
+[Explore Lexirill](https://github.com/AtillaPoyraz/Lexirill) · [Report an issue or suggest a feature](https://github.com/AtillaPoyraz/Lexirill/issues/new/choose)
 
 ## 🛠️ Technical Skills
 
@@ -56,13 +69,16 @@ I enjoy transforming ideas into real-world products while continuously improving
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Mobile & Backend Development
+### Mobile, Web & Backend Development
 
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=for-the-badge&logo=revenuecat&logoColor=white)
 
 ### Artificial Intelligence & Data Science
 
@@ -78,23 +94,17 @@ I enjoy transforming ideas into real-world products while continuously improving
 ![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 
-### Tools & Systems
+### Data Engineering, Tools & Systems
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Apache Parquet](https://img.shields.io/badge/Apache%20Parquet-326699?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-
-## 🔬 Research Interests
-
-- Artificial Intelligence & Machine Learning
-- Predictive Maintenance
-- Remaining Useful Life (RUL) Estimation
-- Aircraft Engine Health Monitoring
-- Computer Vision
-- Intelligent Automation Systems
 
 ## 📊 GitHub Statistics
 
@@ -108,12 +118,7 @@ I enjoy transforming ideas into real-world products while continuously improving
 
 </div>
 
+
 ---
 
-<div align="center">
-
-### Always learning. Always building.
-
-Thanks for visiting my profile!
-
-</div>
+[Portfolio](https://atillapoyraz.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/atilla-poyraz-864406145/) · [Türkçe profil](README.tr.md)
