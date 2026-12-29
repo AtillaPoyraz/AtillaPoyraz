@@ -22,7 +22,7 @@ Mobil ve Web Geliştirme • Yapay Zekâ • Oyun Geliştirme • Havacılık Te
 
 ## Hakkımda
 
-Türkiye'de yaşayan bir bilgisayar mühendisi, bağımsız yazılım geliştirici ve yüksek lisans öğrencisiyim. Mobil ürünler geliştiriyor, uçak motorlarında kestirimci bakım için makine öğrenmesi araştırmaları yürütüyor ve Linux tabanlı güvenilir veri sistemleri geliştiriyorum. Bağımsız oyun geliştirme yoluyla etkileşimli deneyimler üzerine de çalışıyorum.
+Türkiye'de yaşayan bir bilgisayar mühendisi, bağımsız yazılım geliştirici ve yüksek lisans öğrencisiyim. Mobil ürünler ve kurumsal web siteleri geliştiriyor, uçak motorlarında kestirimci bakım için makine öğrenmesi araştırmaları yürütüyor ve Linux tabanlı güvenilir veri sistemleri geliştiriyorum. Bağımsız oyun geliştirme yoluyla etkileşimli deneyimler üzerine de çalışıyorum.
 
 Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalışırken bağımsız yazılım ürünleri geliştiriyor, makine öğrenmesi ve havacılık teknolojileri alanında yüksek lisans araştırmalarımı sürdürüyorum.
 
@@ -32,6 +32,8 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 
 - **Bilgisayar Mühendisliği Yüksek Lisans** — Kütahya Dumlupınar Üniversitesi, 2025–devam (tezli).
 - **Bilgisayar Mühendisliği Lisans** — Kütahya Dumlupınar Üniversitesi, 2017–2024.
+- **Lisans bitirme projesi (2023)** — Unity 2021.3 ve C# ile birinci şahıs korku oyunu prototipi; oyuncu kontrolü, NavMesh tabanlı takip ve animasyon/ses tetikleyicileri.
+- **İngilizce:** iTEP Academic Plus B2.
 - Yüksek lisans araştırması: NASA C-MAPSS verisiyle sensör kaybı altında Kalan Faydalı Ömür (Remaining Useful Life, RUL) tahmini.
 
 [Yazılım özgeçmişi](https://atillapoyraz.github.io/portfolio/resume/tr/) · [Akademik araştırma](https://atillapoyraz.github.io/portfolio/tr/#research) · [Sistem mimarileri](https://atillapoyraz.github.io/portfolio/tr/#architecture) · [Vaka çalışmaları](https://atillapoyraz.github.io/portfolio/case-studies/tr/)
@@ -100,6 +102,8 @@ Projelerin mühendislik çalışmalarını takip et: [Aircraft Engine RUL](https
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B?style=for-the-badge&logo=revenuecat&logoColor=white)
 
 ### Yapay zekâ ve veri bilimi
