@@ -10,7 +10,7 @@
 Mobil Geliştirme • Yapay Zekâ • Oyun Geliştirme • Havacılık Teknolojileri
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atilla-poyraz-864406145/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/tr/)
 
 [English](README.md) · **Türkçe**
 
@@ -21,6 +21,8 @@ Mobil Geliştirme • Yapay Zekâ • Oyun Geliştirme • Havacılık Teknoloji
 ## Hakkımda
 
 Türkiye'de yaşayan bir bilgisayar mühendisi, bağımsız yazılım geliştirici ve yüksek lisans öğrencisiyim. Mobil ürünler geliştiriyor, uçak motorlarında kestirimci bakım için makine öğrenmesi araştırmaları yürütüyor ve Linux tabanlı güvenilir veri sistemleri geliştiriyorum. Bağımsız oyun geliştirme yoluyla etkileşimli deneyimler üzerine de çalışıyorum.
+
+Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalışırken bağımsız yazılım ürünleri geliştiriyor, makine öğrenmesi ve havacılık teknolojileri alanında yüksek lisans araştırmalarımı sürdürüyorum.
 
 Çalışmalarımda ürün geliştirmeyi araştırma, test ve mühendislik disipliniyle bir araya getiriyorum.
 
@@ -49,6 +51,10 @@ Türkiye'de yaşayan bir bilgisayar mühendisi, bağımsız yazılım geliştiri
 - **Araştırma disiplini:** Eğitim, doğrulama ve test verilerini ayırmak; referans modelleri karşılaştırmak; tek metriğe bağlı kalmadan hataları incelemek.
 - **Güvenilir sistemler:** Kalıcı veri toplama, izlenebilirlik, otomatik doğrulama ve hata durumlarını açıkça yönetmek.
 - **İteratif geliştirme:** Ürün ve oyun özelliklerini prototipleyip test ederek iyileştirmek.
+
+## Geliştirme günlükleri
+
+Projelerin mühendislik çalışmalarını takip et: [Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/DEVLOG.tr.md) · [AltcoinHunter V7](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/DEVLOG.tr.md) · [30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/DEVLOG.tr.md)
 
 ## Açık kaynak
 
