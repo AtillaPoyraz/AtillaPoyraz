@@ -12,6 +12,8 @@ Mobil Geliştirme • Yapay Zekâ • Oyun Geliştirme • Havacılık Teknoloji
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atilla-poyraz-864406145/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/tr/)
 
+[![Özgeçmiş](https://img.shields.io/badge/CV-345995?style=for-the-badge&logo=readthedocs&logoColor=white)](https://atillapoyraz.github.io/portfolio/resume/tr/)
+
 [English](README.md) · **Türkçe**
 
 </div>
@@ -25,6 +27,14 @@ Türkiye'de yaşayan bir bilgisayar mühendisi, bağımsız yazılım geliştiri
 Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalışırken bağımsız yazılım ürünleri geliştiriyor, makine öğrenmesi ve havacılık teknolojileri alanında yüksek lisans araştırmalarımı sürdürüyorum.
 
 Çalışmalarımda ürün geliştirmeyi araştırma, test ve mühendislik disipliniyle bir araya getiriyorum.
+
+## Eğitim ve araştırma
+
+- **Bilgisayar Mühendisliği Yüksek Lisans** — Kütahya Dumlupınar Üniversitesi, 2025–devam (tezli).
+- **Bilgisayar Mühendisliği Lisans** — Kütahya Dumlupınar Üniversitesi, 2017–2024.
+- Yüksek lisans araştırması: NASA C-MAPSS verisiyle sensör kaybı altında Kalan Faydalı Ömür (Remaining Useful Life, RUL) tahmini.
+
+[Yazılım özgeçmişi](https://atillapoyraz.github.io/portfolio/resume/tr/) · [Akademik araştırma](https://atillapoyraz.github.io/portfolio/tr/#research) · [Sistem mimarileri](https://atillapoyraz.github.io/portfolio/tr/#architecture)
 
 ## Öne çıkan projeler
 
