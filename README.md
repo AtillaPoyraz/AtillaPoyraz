@@ -22,6 +22,8 @@ Mobile Development • Artificial Intelligence • Game Development • Aviation
 
 Computer engineer, independent software developer and MSc student in Türkiye. I develop mobile products, study machine learning for aircraft-engine predictive maintenance, and build reliable Linux-based data systems. I also explore interactive experiences through independent game development.
 
+Currently working as an Electrical Field Engineer on a large-scale construction project, while independently developing software products and pursuing graduate research in machine learning and aviation technology.
+
 My work brings practical product development together with research, testing and engineering discipline.
 
 ## Featured projects
@@ -49,6 +51,10 @@ My work brings practical product development together with research, testing and
 - **Research rigor:** separate training, validation and testing; compare baselines; investigate errors instead of relying on a single metric.
 - **Reliable systems:** prioritize durable data collection, traceability, automated verification and explicit handling of failure.
 - **Iterative development:** prototype gameplay and product features, test the behavior, then refine the implementation.
+
+## Development journals
+
+Follow the engineering work behind the projects: [Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/DEVLOG.md) · [AltcoinHunter V7](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/DEVLOG.md) · [30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/DEVLOG.md)
 
 ## Open source
 
