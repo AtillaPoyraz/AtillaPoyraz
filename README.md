@@ -138,7 +138,7 @@ Follow the engineering work behind the projects: [Aircraft Engine RUL](https://g
 
 <img width="48%" src="assets/stats/overview.svg" alt="Public GitHub statistics" />
 
-<img width="48%" src="assets/stats/language-breakdown.svg" alt="Programming language distribution, equal weight per repository" />
+<img width="48%" src="assets/stats/language-distribution.svg" alt="Programming language distribution, equal weight per repository" />
 
 
 </div>

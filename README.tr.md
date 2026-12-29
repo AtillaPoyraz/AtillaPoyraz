@@ -138,7 +138,7 @@ Projelerin mühendislik çalışmalarını takip et: [Aircraft Engine RUL](https
 
 <img width="48%" src="assets/stats/overview-tr.svg" alt="Herkese açık GitHub istatistikleri" />
 
-<img width="48%" src="assets/stats/language-breakdown-tr.svg" alt="Programlama dili dağılımı, eşit depo ağırlığı" />
+<img width="48%" src="assets/stats/language-distribution-tr.svg" alt="Programlama dili dağılımı, eşit depo ağırlığı" />
 
 
 </div>

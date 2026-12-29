@@ -113,11 +113,11 @@ def txt(x,y,value,size=13,color="#c9d7e5",weight=400,anchor="start"):
 def rect(x,y,w,h,fill,rx=0,stroke="none"):
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}"/>'
 
-def svg(title,desc,body,height=242):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="460" height="{height}" viewBox="0 0 460 {height}" role="img" aria-labelledby="title desc">\n'
+def svg(title,desc,body):
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="460" height="242" viewBox="0 0 460 242" role="img" aria-labelledby="title desc">\n'
             f'<title id="title">{escape(title)}</title><desc id="desc">{escape(desc)}</desc>\n'
             '<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">'
-            + rect(.5,.5,459,height-1,"#0d141e",12,"#26384a")
+            + rect(.5,.5,459,241,"#0d141e",12,"#26384a")
             + rect(18,20,4,25,"#58a6ff",2)
             + txt(34,39,title,19,"#e6edf3",650) + body + '</g></svg>\n')
 
@@ -151,11 +151,8 @@ def language_card(d,tr):
         message = "Henüz dil verisi yok" if tr else "No language data yet"
         return svg(title,message,txt(20,120,message,15))
     items = sorted(sizes.items(), key=lambda item: (-item[1], item[0].casefold()))
-    columns = 3 if len(items)>8 else 2
-    rows = (len(items)+columns-1)//columns
-    step = 24 if columns==3 else 29
-    last_y = 99+(rows-1)*step
-    height = max(242,last_y+56)
+    if len(items)>8:
+        items = items[:7] + [("Other",sum(v for _,v in items[7:]))]
     body = ""
     pos = 20
     for i,(name,value) in enumerate(items):
@@ -163,22 +160,19 @@ def language_card(d,tr):
         color = COLORS.get(name,PALETTE[i%len(PALETTE)])
         body += rect(round(pos,2),65,round(width,2),12,color)
         pos += width
-        x,y = 20+(i%columns)*(216 if columns==2 else 143),99+(i//columns)*step
-        label_limit = 20 if columns==2 else 12
-        label = name if len(name)<=label_limit else name[:label_limit-1]+"…"
-        body += rect(x,y-9,9,9,color,3)
-        body += txt(x+13,y,label,12 if columns==2 else 10)
-        percent = "<0.1%" if 0<value/total<0.0005 else f"{value/total:.1%}"
-        body += txt(x+(199 if columns==2 else 132),y,percent,12 if columns==2 else 10,"#e6edf3",600,"end")
+        x,y = 20+(i%2)*216,99+(i//2)*29
+        label = "Diğer" if tr and name=="Other" else name
+        body += rect(x,y-10,10,10,color,3)
+        body += txt(x+17,y,label if len(label)<=20 else label[:19]+"…",12)
+        body += txt(x+199,y,f"{value/total:.1%}",12,"#e6edf3",600,"end")
     if d.get("basis") == "equal_repos":
         foot = "Her kod içeren depo eşit ağırlıklı" if tr else "Equal weight per repository with code"
         scope = ("Açık + seçili özel depolar · fork hariç" if tr else "Public + selected private repositories · no forks") if d.get("language_scope") == "mixed" else ("Açık depolar · fork hariç" if tr else "Public repositories · no forks")
     else:
         foot = "Kod baytlarına göre" if tr else "By code bytes"
         scope = "Açık + seçili özel depolar" if tr else "Public + selected private repositories"
-    body += txt(20,height-31,foot,11,"#8b9eb1") + txt(20,height-14,scope,10,"#8b9eb1")
-    summary = "; ".join(f"{n}: "+("<0.1%" if 0<v/total<0.0005 else f"{v/total:.1%}") for n,v in items)
-    return svg(title,summary,body,height)
+    body += txt(20,211,foot,11,"#8b9eb1") + txt(20,228,scope,10,"#8b9eb1")
+    return svg(title, "; ".join(f"{n}: {v/total:.1%}" for n,v in items),body)
 
 def render(data):
     OUT.mkdir(parents=True,exist_ok=True)
@@ -186,7 +180,7 @@ def render(data):
     for tr in (False,True):
         suffix = "-tr" if tr else ""
         results[f"overview{suffix}.svg"] = stats_card(data,tr)
-        results[f"language-breakdown{suffix}.svg"] = language_card(data,tr)
+        results[f"language-distribution{suffix}.svg"] = language_card(data,tr)
     # Validate all four documents before touching existing files.
     for content in results.values():
         ElementTree.fromstring(content)
