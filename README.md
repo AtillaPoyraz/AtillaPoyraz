@@ -12,7 +12,7 @@ Mobile Development • Artificial Intelligence • Game Development • Aviation
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atilla-poyraz-864406145/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atillapoyraz.github.io/portfolio/)
 
-[![Résumé](https://img.shields.io/badge/Resume-345995?style=for-the-badge&logo=readthedocs&logoColor=white)](https://atillapoyraz.github.io/portfolio/resume/)
+[![Resume](https://img.shields.io/badge/Resume-345995?style=for-the-badge&logo=readthedocs&logoColor=white)](https://atillapoyraz.github.io/portfolio/resume/)
 
 **English** · [Türkçe](README.tr.md)
 
@@ -34,7 +34,7 @@ My work brings practical product development together with research, testing and
 - **BSc in Computer Engineering** — Kütahya Dumlupınar University, 2017–2024.
 - Graduate research: Remaining Useful Life (RUL) estimation under sensor loss using NASA C-MAPSS.
 
-[View software résumé](https://atillapoyraz.github.io/portfolio/resume/) · [Academic research](https://atillapoyraz.github.io/portfolio/#research) · [Architecture diagrams](https://atillapoyraz.github.io/portfolio/#architecture)
+[View software resume](https://atillapoyraz.github.io/portfolio/resume/) · [Academic research](https://atillapoyraz.github.io/portfolio/#research) · [Architecture diagrams](https://atillapoyraz.github.io/portfolio/#architecture) · [Case studies](https://atillapoyraz.github.io/portfolio/case-studies/)
 
 ## Featured projects
 
