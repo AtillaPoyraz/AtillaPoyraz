@@ -45,7 +45,7 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 | Proje | Ne yapıyor? | Bağlantılar |
 | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Lexirill/main/docs/brand/icon.svg" alt="Lexirill logosu" width="48" /> **Lexirill** | Ücretsiz, reklamsız ve açık kaynak kelime öğrenme uygulaması; yerel widget'lar, çevrimdışı çalışma ve tekrar. iOS yayında, Android kapalı testte. | [Türkçe README](https://github.com/AtillaPoyraz/Lexirill/blob/main/README.tr.md) · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) |
-| <img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logosu" width="48" /> **CadetReady** | Cadet pilot adayları için yapay zekâ destekli konuşma, mülakat ve bilişsel egzersiz pratiği ile hazırlık planlama. iOS yayında. | [Türkçe tanıtım](https://github.com/AtillaPoyraz/CadetReady-Showcase/blob/main/README.tr.md) · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) |
+| <img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logosu" width="48" /> **CadetReady** | Pilot adayları için konuşma, mülakat ve hazırlık planlama. iOS yayında; geliştirme sürümünde 14 psikoteknik egzersiz, CRM ve Aviation English. | [Türkçe tanıtım](https://github.com/AtillaPoyraz/CadetReady-Showcase/blob/main/README.tr.md) · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logosu" width="48" /> **Monease** | Yerel öncelikli kişisel finans takibi, düzenli faturalar, bütçeler ve nakit akışı tahminleri. Yayın hazırlığında. | [Türkçe tanıtım](https://github.com/AtillaPoyraz/Monease-Showcase/blob/main/README.tr.md) |
 
 ### Kurumsal web geliştirme
@@ -59,7 +59,7 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 | Proje | Mühendislik odağı | Dokümantasyon |
 | :--- | :--- | :--- |
 | **Aircraft Engine RUL** | NASA C-MAPSS verisi, zaman serisi regresyonu, LSTM ve sensör kaybı deneyleriyle kalan faydalı ömür tahmini. Yüksek lisans araştırması. | [Araştırma metodolojisi](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/README.tr.md) |
-| **AltcoinHunter V7** | Raspberry Pi 4 ve Ubuntu hibrit altyapısı, kalıcı piyasa verisi hatları, veri uygunluğu, geçmiş veri analizi ve paper simülasyon. Yalnızca araştırma. | [Sistem mimarisi](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/README.tr.md) |
+| **AltcoinHunter** | Raspberry Pi 4 ve Ubuntu hibrit altyapısı, kalıcı piyasa verisi hatları, veri uygunluğu, geçmiş veri analizi ve paper simülasyon. Yalnızca araştırma. | [Sistem mimarisi](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/README.tr.md) |
 | **30 Seconds Ahead** | Unreal Engine 5 ile özgün birinci şahıs psikolojik korku ve bulmaca oyunu; oyun etkileşimi, durum yönetimi ve prototipleme. Geliştirme aşamasında. | [Oyun tanıtımı](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/README.tr.md) |
 | **Unknown** | iOS için iki dilli interaktif kurgu; JSON hikâye motoru, dallanan seçimler ve yerel ilerleme. Geliştirme aşamasında. | [Vitrin](https://github.com/AtillaPoyraz/Unknown-Showcase/blob/main/README.tr.md) |
 
@@ -72,7 +72,7 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 
 ## Geliştirme günlükleri
 
-Projelerin mühendislik çalışmalarını takip et: [Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/DEVLOG.tr.md) · [AltcoinHunter V7](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/DEVLOG.tr.md) · [30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/DEVLOG.tr.md)
+Projelerin mühendislik çalışmalarını takip et: [CadetReady](https://github.com/AtillaPoyraz/CadetReady-Showcase/blob/main/DEVLOG.tr.md) · [Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/DEVLOG.tr.md) · [AltcoinHunter](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/DEVLOG.tr.md) · [30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/DEVLOG.tr.md)
 
 ## Açık kaynak
 

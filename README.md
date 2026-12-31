@@ -45,7 +45,7 @@ My work brings practical product development together with research, testing and
 | Project | What it does | Explore |
 | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Lexirill/main/docs/brand/icon.svg" alt="Lexirill logo" width="48" /> **Lexirill** | Free, ad-free, open-source vocabulary learning with native widgets, offline study and review. iOS released; Android closed testing. | [Repository](https://github.com/AtillaPoyraz/Lexirill) · [App Store](https://apps.apple.com/tr/app/lexirill/id6850663601?l=tr) · [Web demo](https://atillapoyraz.github.io/Lexirill/) |
-| <img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logo" width="48" /> **CadetReady** | AI-assisted speaking and interview practice, cognitive exercises and preparation planning for cadet pilot candidates. iOS released. | [Showcase](https://github.com/AtillaPoyraz/CadetReady-Showcase) · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) |
+| <img src="https://raw.githubusercontent.com/AtillaPoyraz/CadetReady-Showcase/main/assets/cadetready-app-icon.png" alt="CadetReady logo" width="48" /> **CadetReady** | Pilot preparation with speaking, interviews and planning. iOS released; development build adds 14 psychometric exercises, CRM and Aviation English. | [Showcase](https://github.com/AtillaPoyraz/CadetReady-Showcase) · [App Store](https://apps.apple.com/tr/app/cadetready/id6775958771) |
 | <img src="https://raw.githubusercontent.com/AtillaPoyraz/Monease-Showcase/main/assets/monease-icon.png" alt="Monease logo" width="48" /> **Monease** | Local-first personal finance tracking, recurring bills, budgets and cash-flow estimates. Release preparation. | [Showcase](https://github.com/AtillaPoyraz/Monease-Showcase) |
 
 ### Corporate web development
@@ -59,7 +59,7 @@ My work brings practical product development together with research, testing and
 | Project | Engineering focus | Documentation |
 | :--- | :--- | :--- |
 | **Aircraft Engine RUL** | Robust Remaining Useful Life estimation with NASA C-MAPSS, time-series regression, LSTM and sensor-loss experiments. Master's research. | [Research methodology](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research) |
-| **AltcoinHunter V7** | Hybrid Raspberry Pi 4 and Ubuntu research infrastructure, durable market-data pipelines, data qualification, replay and paper simulation. Research only. | [System architecture](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase) |
+| **AltcoinHunter** | Hybrid Raspberry Pi 4 and Ubuntu research infrastructure, durable market-data pipelines, data qualification, replay and paper simulation. Research only. | [System architecture](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase) |
 | **30 Seconds Ahead** | Original first-person psychological horror and puzzle game in Unreal Engine 5. Gameplay interaction, state management and prototyping. In development. | [Game showcase](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase) |
 | **Unknown** | Bilingual interactive fiction for iOS; JSON narrative engine, branching choices and local progression. In development. | [Showcase](https://github.com/AtillaPoyraz/Unknown-Showcase) |
 
@@ -72,7 +72,7 @@ My work brings practical product development together with research, testing and
 
 ## Development journals
 
-Follow the engineering work behind the projects: [Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/DEVLOG.md) · [AltcoinHunter V7](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/DEVLOG.md) · [30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/DEVLOG.md)
+Follow the engineering work behind the projects: [CadetReady](https://github.com/AtillaPoyraz/CadetReady-Showcase/blob/main/DEVLOG.md) · [Aircraft Engine RUL](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/DEVLOG.md) · [AltcoinHunter](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/DEVLOG.md) · [30 Seconds Ahead](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/DEVLOG.md)
 
 ## Open source
 
