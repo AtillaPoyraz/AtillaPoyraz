@@ -61,7 +61,7 @@ Büyük ölçekli bir inşaat projesinde Elektrik Saha Mühendisi olarak çalı�
 | **Aircraft Engine RUL** | NASA C-MAPSS verisi, zaman serisi regresyonu, LSTM ve sensör kaybı deneyleriyle kalan faydalı ömür tahmini. Yüksek lisans araştırması. | [Araştırma metodolojisi](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research/blob/main/README.tr.md) |
 | **AltcoinHunter V7** | Raspberry Pi 4 ve Ubuntu hibrit altyapısı, kalıcı piyasa verisi hatları, veri uygunluğu, geçmiş veri analizi ve paper simülasyon. Yalnızca araştırma. | [Sistem mimarisi](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase/blob/main/README.tr.md) |
 | **30 Seconds Ahead** | Unreal Engine 5 ile özgün birinci şahıs psikolojik korku ve bulmaca oyunu; oyun etkileşimi, durum yönetimi ve prototipleme. Geliştirme aşamasında. | [Oyun tanıtımı](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase/blob/main/README.tr.md) |
-| **Unknown** | Etkileşimli, hikâye odaklı mobil oyun. Geliştirme aşamasında. | — |
+| **Unknown** | iOS için iki dilli interaktif kurgu; JSON hikâye motoru, dallanan seçimler ve yerel ilerleme. Geliştirme aşamasında. | [Vitrin](https://github.com/AtillaPoyraz/Unknown-Showcase/blob/main/README.tr.md) |
 
 ## Mühendislik yaklaşımım
 

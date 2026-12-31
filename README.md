@@ -61,7 +61,7 @@ My work brings practical product development together with research, testing and
 | **Aircraft Engine RUL** | Robust Remaining Useful Life estimation with NASA C-MAPSS, time-series regression, LSTM and sensor-loss experiments. Master's research. | [Research methodology](https://github.com/AtillaPoyraz/Aircraft-Engine-RUL-Research) |
 | **AltcoinHunter V7** | Hybrid Raspberry Pi 4 and Ubuntu research infrastructure, durable market-data pipelines, data qualification, replay and paper simulation. Research only. | [System architecture](https://github.com/AtillaPoyraz/AltcoinHunter-Showcase) |
 | **30 Seconds Ahead** | Original first-person psychological horror and puzzle game in Unreal Engine 5. Gameplay interaction, state management and prototyping. In development. | [Game showcase](https://github.com/AtillaPoyraz/ThirtySecondsAhead-Showcase) |
-| **Unknown** | Interactive, story-driven mobile game. In development. | — |
+| **Unknown** | Bilingual interactive fiction for iOS; JSON narrative engine, branching choices and local progression. In development. | [Showcase](https://github.com/AtillaPoyraz/Unknown-Showcase) |
 
 ## Engineering approach
 
